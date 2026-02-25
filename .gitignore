@@ -1,0 +1,9 @@
+target/
+.m2/
+.vscode/
+.idea/
+.gemini/
+.agents/
+*.iml
+*.log
+.DS_Store
